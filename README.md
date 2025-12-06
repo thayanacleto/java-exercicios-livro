@@ -1,4 +1,5 @@
-# Exercícios de Java - Livro XYZ
+# Exercícios de Java - Livro Use A Cabeça Java
+by Kathy Sierra
 
 Repositório com exercícios de Java do livro Use A Cabeça Java by Kathy Sierra para prática de lógica de programação, estruturas de controle, funções e orientação a objetos.
 
